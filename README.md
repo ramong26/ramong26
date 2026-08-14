@@ -1,4 +1,4 @@
-## Hi 👋
+## 🤪👍
 
 <strong>📝 Recent Posts</strong>
 - [Vite 8에서 오래된 라이브러리가 function이 아닌 object로 import된 문제 추적하기](https://velog.io/@ramong26/Vite-8%EC%97%90%EC%84%9C-%EC%98%A4%EB%9E%98%EB%90%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EA%B0%80-function%EC%9D%B4-%EC%95%84%EB%8B%8C-object%EB%A1%9C-import%EB%90%9C-%EB%AC%B8%EC%A0%9C-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)
